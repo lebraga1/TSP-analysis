@@ -1,0 +1,202 @@
+[dantzig42] carregando...
+[dantzig42] N=42 carregada em 0.0149s. Executando...
+  trivial: repetição 1/5
+  trivial: repetição 2/5
+  trivial: repetição 3/5
+  trivial: repetição 4/5
+  trivial: repetição 5/5
+  nearest_neighbor: repetição 1/5
+  nearest_neighbor: repetição 2/5
+  nearest_neighbor: repetição 3/5
+  nearest_neighbor: repetição 4/5
+  nearest_neighbor: repetição 5/5
+  twice_around_tree: repetição 1/5
+  twice_around_tree: repetição 2/5
+  twice_around_tree: repetição 3/5
+  twice_around_tree: repetição 4/5
+  twice_around_tree: repetição 5/5
+  christofides: repetição 1/5
+  christofides: repetição 2/5
+  christofides: repetição 3/5
+  christofides: repetição 4/5
+  christofides: repetição 5/5
+  B&B (trivial): repetição 1/1
+  B&B (nearest_neighbor): repetição 1/1
+  B&B (twice_around_tree): repetição 1/1
+  B&B (christofides): repetição 1/1
+[dantzig42] concluída.
+[swiss42] carregando...
+[swiss42] N=42 carregada em 0.0172s. Executando...
+  trivial: repetição 1/5
+  trivial: repetição 2/5
+  trivial: repetição 3/5
+  trivial: repetição 4/5
+  trivial: repetição 5/5
+  nearest_neighbor: repetição 1/5
+  nearest_neighbor: repetição 2/5
+  nearest_neighbor: repetição 3/5
+  nearest_neighbor: repetição 4/5
+  nearest_neighbor: repetição 5/5
+  twice_around_tree: repetição 1/5
+  twice_around_tree: repetição 2/5
+  twice_around_tree: repetição 3/5
+  twice_around_tree: repetição 4/5
+  twice_around_tree: repetição 5/5
+  christofides: repetição 1/5
+  christofides: repetição 2/5
+  christofides: repetição 3/5
+  christofides: repetição 4/5
+  christofides: repetição 5/5
+  B&B (trivial): repetição 1/1
+  B&B (nearest_neighbor): repetição 1/1
+  B&B (twice_around_tree): repetição 1/1
+  B&B (christofides): repetição 1/1
+[swiss42] concluída.
+[att48] carregando...
+[att48] N=48 carregada em 0.8494s. Executando...
+  trivial: repetição 1/5
+  trivial: repetição 2/5
+  trivial: repetição 3/5
+  trivial: repetição 4/5
+  trivial: repetição 5/5
+  nearest_neighbor: repetição 1/5
+  nearest_neighbor: repetição 2/5
+  nearest_neighbor: repetição 3/5
+  nearest_neighbor: repetição 4/5
+  nearest_neighbor: repetição 5/5
+  twice_around_tree: repetição 1/5
+  twice_around_tree: repetição 2/5
+  twice_around_tree: repetição 3/5
+  twice_around_tree: repetição 4/5
+  twice_around_tree: repetição 5/5
+  christofides: repetição 1/5
+  christofides: repetição 2/5
+  christofides: repetição 3/5
+  christofides: repetição 4/5
+  christofides: repetição 5/5
+  convex_hull_insertion: repetição 1/5
+  convex_hull_insertion: repetição 2/5
+  convex_hull_insertion: repetição 3/5
+  convex_hull_insertion: repetição 4/5
+  convex_hull_insertion: repetição 5/5
+  B&B (trivial): repetição 1/1
+  B&B (nearest_neighbor): repetição 1/1
+  B&B (twice_around_tree): repetição 1/1
+  B&B (christofides): repetição 1/1
+  B&B (convex_hull_insertion): repetição 1/1
+[att48] concluída.
+[gr48] carregando...
+[gr48] N=48 carregada em 0.6867s. Executando...
+  trivial: repetição 1/5
+  trivial: repetição 2/5
+  trivial: repetição 3/5
+  trivial: repetição 4/5
+  trivial: repetição 5/5
+  nearest_neighbor: repetição 1/5
+  nearest_neighbor: repetição 2/5
+  nearest_neighbor: repetição 3/5
+  nearest_neighbor: repetição 4/5
+  nearest_neighbor: repetição 5/5
+  twice_around_tree: repetição 1/5
+  twice_around_tree: repetição 2/5
+  twice_around_tree: repetição 3/5
+  twice_around_tree: repetição 4/5
+  twice_around_tree: repetição 5/5
+  christofides: repetição 1/5
+  christofides: repetição 2/5
+  christofides: repetição 3/5
+  christofides: repetição 4/5
+  christofides: repetição 5/5
+  B&B (trivial): repetição 1/1
+  B&B (nearest_neighbor): repetição 1/1
+  B&B (twice_around_tree): repetição 1/1
+  B&B (christofides): repetição 1/1
+[gr48] concluída.
+[hk48] carregando...
+[hk48] N=48 carregada em 0.6836s. Executando...
+  trivial: repetição 1/5
+  trivial: repetição 2/5
+  trivial: repetição 3/5
+  trivial: repetição 4/5
+  trivial: repetição 5/5
+  nearest_neighbor: repetição 1/5
+  nearest_neighbor: repetição 2/5
+  nearest_neighbor: repetição 3/5
+  nearest_neighbor: repetição 4/5
+  nearest_neighbor: repetição 5/5
+  twice_around_tree: repetição 1/5
+  twice_around_tree: repetição 2/5
+  twice_around_tree: repetição 3/5
+  twice_around_tree: repetição 4/5
+  twice_around_tree: repetição 5/5
+  christofides: repetição 1/5
+  christofides: repetição 2/5
+  christofides: repetição 3/5
+  christofides: repetição 4/5
+  christofides: repetição 5/5
+  B&B (trivial): repetição 1/1
+  B&B (nearest_neighbor): repetição 1/1
+  B&B (twice_around_tree): repetição 1/1
+  B&B (christofides): repetição 1/1
+[hk48] concluída.
+[brazil58] carregando...
+[brazil58] N=58 carregada em 0.7003s. Executando...
+  trivial: repetição 1/5
+  trivial: repetição 2/5
+  trivial: repetição 3/5
+  trivial: repetição 4/5
+  trivial: repetição 5/5
+  nearest_neighbor: repetição 1/5
+  nearest_neighbor: repetição 2/5
+  nearest_neighbor: repetição 3/5
+  nearest_neighbor: repetição 4/5
+  nearest_neighbor: repetição 5/5
+  twice_around_tree: repetição 1/5
+  twice_around_tree: repetição 2/5
+  twice_around_tree: repetição 3/5
+  twice_around_tree: repetição 4/5
+  twice_around_tree: repetição 5/5
+  christofides: repetição 1/5
+  christofides: repetição 2/5
+  christofides: repetição 3/5
+  christofides: repetição 4/5
+  christofides: repetição 5/5
+  B&B (trivial): repetição 1/1
+  B&B (nearest_neighbor): repetição 1/1
+  B&B (twice_around_tree): repetição 1/1
+  B&B (christofides): repetição 1/1
+[brazil58] concluída.
+[st70] carregando...
+[st70] N=70 carregada em 0.7476s. Executando...
+  trivial: repetição 1/5
+  trivial: repetição 2/5
+  trivial: repetição 3/5
+  trivial: repetição 4/5
+  trivial: repetição 5/5
+  nearest_neighbor: repetição 1/5
+  nearest_neighbor: repetição 2/5
+  nearest_neighbor: repetição 3/5
+  nearest_neighbor: repetição 4/5
+  nearest_neighbor: repetição 5/5
+  twice_around_tree: repetição 1/5
+  twice_around_tree: repetição 2/5
+  twice_around_tree: repetição 3/5
+  twice_around_tree: repetição 4/5
+  twice_around_tree: repetição 5/5
+  christofides: repetição 1/5
+  christofides: repetição 2/5
+  christofides: repetição 3/5
+  christofides: repetição 4/5
+  christofides: repetição 5/5
+  convex_hull_insertion: repetição 1/5
+  convex_hull_insertion: repetição 2/5
+  convex_hull_insertion: repetição 3/5
+  convex_hull_insertion: repetição 4/5
+  convex_hull_insertion: repetição 5/5
+  B&B (trivial): repetição 1/1
+  B&B (nearest_neighbor): repetição 1/1
+  B&B (twice_around_tree): repetição 1/1
+  B&B (christofides): repetição 1/1
+  B&B (convex_hull_insertion): repetição 1/1
+[st70] concluída.
+Resultados gravados em: results\benchmark_grandes.json
