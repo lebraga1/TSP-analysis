@@ -12,7 +12,8 @@ Implementação e avaliação de algoritmos para o Problema do Caixeiro Viajante
 O código foi inicialmente gerado utilizando LLMs e então refatorado para corrigir problemas e incompatibilidades.
 
 [Histórico para geração da parte experimental](https://chatgpt.com/share/6b063fc7-cc70-83ea-b6dd-c755778dd721)
-[Histórico para analise experimental]
+
+[Histórico para analise experimental](https://pastebin.com/rJ7MreeJ)
 
 ## Requisitos
 
