@@ -2,6 +2,11 @@
 
 Implementação e avaliação de algoritmos para o Problema do Caixeiro Viajante (TSP).
 
+## Alunos
+
+* Leônidas José Furtado Braga - 2023079815
+* Yuri Viana - 
+
 ## LLMs
 
 O código foi inicialmente gerado utilizando LLMs e então refatorado para corrigir problemas e incompatibilidades.
