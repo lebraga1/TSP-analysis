@@ -5,13 +5,14 @@ Implementação e avaliação de algoritmos para o Problema do Caixeiro Viajante
 ## Alunos
 
 * Leônidas José Furtado Braga - 2023079815
-* Yuri Viana - 
+* Yuri Viana - 2024101466
 
 ## LLMs
 
 O código foi inicialmente gerado utilizando LLMs e então refatorado para corrigir problemas e incompatibilidades.
 
 [Histórico para geração da parte experimental](https://chatgpt.com/share/6b063fc7-cc70-83ea-b6dd-c755778dd721)
+[Histórico para analise experimental]
 
 ## Requisitos
 
