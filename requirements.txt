@@ -1,2 +1,6 @@
 networkx
 tsplib95
+numpy
+pandas
+matplotlib
+scikit-learn
